@@ -2,3 +2,7 @@ name = "the-mine-new"
 main = "index.js"
 compatibility_date = "2026-12-03"
 
+[[d1_databases]]
+binding = "DB"
+database_name = "the-mine-new-db"
+database_id = "38655e79-12fa-44d2-9ae1-531d36d19f8b"
